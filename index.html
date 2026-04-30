@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Page</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body, html {
+        height: 100%;
+        font-family: Arial, sans-serif;
+    }
+
+    /* FULL BACKGROUND */
+   .hero {
+    height: 100vh;
+    width: 100%;
+    
+    background: url('bg1.png') no-repeat center top; /* 🔥 FIX */
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+   
+
+    /* CENTER CALL BUTTON */
+    .call-btn {
+    position: relative;
+    z-index: 2;
+
+    background: #FF6A00; /* 🔥 Avast orange */
+    color: #fff;
+
+    padding: 16px 32px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    border: 2px solid #000;
+
+    /* 3D effect */
+    box-shadow: 0 6px 0 #000, 0 10px 20px rgba(0,0,0,0.4);
+
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+.call-btn:hover {
+    background: #ff7f26; /* lighter orange */
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #000, 0 6px 10px rgba(0,0,0,0.3);
+}
+}
+
+
+
+/* 🔥 Attention animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.call-btn {
+    animation: pulse 1.5s infinite;
+}
+/* 📱 Mobile Optimization */
+@media (max-width: 768px) {
+    .call-btn {
+        font-size: 14px;           /* smaller text */
+        padding: 12px 20px;        /* tighter spacing */
+        border-radius: 40px;
+        text-align: center;
+
+        /* make it fit nicely */
+        width: 90%;
+        max-width: 320px;
+        justify-content: center;
+    }
+}
+
+/* 📱 Extra small screens */
+@media (max-width: 480px) {
+    .call-btn {
+        font-size: 13px;
+        padding: 10px 16px;
+        gap: 6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <a href="tel:+1-877-348-1063 " class="call-btn">
+        📞 Call Avast Support - +1(877)-348-1063
+    </a>
+</div>
+
+</body>
+</html>
